@@ -12,7 +12,7 @@ A simple and beginner-friendly **To-Do List web application** built using **HTML
 * Simple and responsive design
 
 ## Screenshot
-![To-do-list](screenshot.png)
+![To-do-list](Screenshot.png)
 
 ## Live Demo
 https://praptipanchal.github.io/To-do-list/
