@@ -11,7 +11,11 @@ A simple and beginner-friendly **To-Do List web application** built using **HTML
 * Press **Enter** to add a task
 * Simple and responsive design
 
+## Screenshot
+![To-do-list](screenshot.png)
+
 ## Live Demo
+https://praptipanchal.github.io/To-do-list/
 
 
 ## 🛠️ Technologies Used
